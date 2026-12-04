@@ -1,0 +1,9 @@
+[   27961ms] [VERBOSE] [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o @ http://127.0.0.1:8989/login_password_page.php:1
+[ 1690688ms] TypeError: Cannot read properties of undefined (reading 'charAt')
+    at filter_named_filter_dirty (http://127.0.0.1:8989/js/bugFilter.js:102:20)
+    at filter_field_dirty (http://127.0.0.1:8989/js/bugFilter.js:113:3)
+    at filter_toggle_field_changed (http://127.0.0.1:8989/js/bugFilter.js:67:3)
+    at filter_highlight_changes (http://127.0.0.1:8989/js/bugFilter.js:75:2)
+    at HTMLInputElement.<anonymous> (http://127.0.0.1:8989/js/bugFilter.js:48:3)
+    at HTMLDocument.dispatch (http://127.0.0.1:8989/js/jquery-2.2.4.min.js:3:7537)
+    at r.handle (http://127.0.0.1:8989/js/jquery-2.2.4.min.js:3:5620)

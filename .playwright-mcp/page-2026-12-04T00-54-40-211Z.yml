@@ -1,0 +1,19 @@
+- generic [ref=f1e14]:
+  - heading " Entrar" [level=4] [ref=f1e15]:
+    - generic [ref=f1e16]: 
+    - text: Entrar
+  - group [ref=f1e19]:
+    - text: Digite a senha para 'administrator'
+    - generic [ref=f1e21]:
+      - textbox "" [active] [ref=f1e22]:
+        - /placeholder: Senha
+      - generic [ref=f1e23]: 
+    - generic [ref=f1e25]:
+      - checkbox "Mantenha-me conectado(a)" [ref=f1e26] [cursor=pointer]
+      - generic [ref=f1e27] [cursor=pointer]: Mantenha-me conectado(a)
+    - generic [ref=f1e29]:
+      - checkbox " Somente permitir que sua sessão seja utilizada a partir deste endereço IP." [checked] [ref=f1e30] [cursor=pointer]
+      - generic [ref=f1e31] [cursor=pointer]:  Somente permitir que sua sessão seja utilizada a partir deste endereço IP.
+    - button "Entrar" [ref=f1e33] [cursor=pointer]
+    - link "Perdeu a sua senha?" [ref=f1e35] [cursor=pointer]:
+      - /url: lost_pwd_page.php?username=administrator

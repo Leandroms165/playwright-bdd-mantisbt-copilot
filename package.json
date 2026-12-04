@@ -1,0 +1,10 @@
+{
+   "scripts": {
+    "bdd:gen": "bddgen",
+    "test": "bddgen && playwright test",
+    "test:headed": "bddgen && playwright test --headed",
+    "test:debug": "bddgen && playwright test --debug=inspector",
+    "test:ui": "bddgen && playwright test --ui",
+    "report": "playwright show-report"
+  }
+}

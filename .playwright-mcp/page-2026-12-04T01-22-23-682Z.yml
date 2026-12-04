@@ -1,0 +1,277 @@
+- generic [active] [ref=f7e1]:
+  - generic [ref=f7e2]:
+    - generic:
+      - generic [ref=f7e3]:
+        - link "MantisBT" [ref=f7e4] [cursor=pointer]:
+          - /url: /my_view_page.php
+        - text: 
+      - list [ref=f7e6]:
+        - listitem [ref=f7e7]:
+          - generic [ref=f7e8]:
+            - link " Criar Tarefa" [ref=f7e9] [cursor=pointer]:
+              - /url: bug_report_page.php
+              - generic [ref=f7e10]: 
+              - text: Criar Tarefa
+            - link " Convidar Usuários" [ref=f7e11] [cursor=pointer]:
+              - /url: manage_user_create_page.php
+              - generic [ref=f7e12]: 
+              - text: Convidar Usuários
+        - listitem [ref=f7e13]:
+          - link "PROJETO TESTE " [ref=f7e14] [cursor=pointer]:
+            - /url: "#"
+            - text: PROJETO TESTE
+            - generic [ref=f7e15]: 
+        - listitem [ref=f7e16]:
+          - link " administrator " [ref=f7e17] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=f7e18]: 
+            - generic [ref=f7e19]: administrator
+            - generic [ref=f7e20]: 
+          - text:   
+  - generic [ref=f7e21]:
+    - generic [ref=f7e22]:
+      - list [ref=f7e23]:
+        - listitem [ref=f7e24]:
+          - link " Minha Visão" [ref=f7e25] [cursor=pointer]:
+            - /url: /my_view_page.php
+            - generic [ref=f7e26]: 
+            - text: Minha Visão
+        - listitem [ref=f7e27]:
+          - link " Ver Tarefas" [ref=f7e28] [cursor=pointer]:
+            - /url: /view_all_bug_page.php
+            - generic [ref=f7e29]: 
+            - text: Ver Tarefas
+        - listitem [ref=f7e30]:
+          - link " Criar Tarefa" [ref=f7e31] [cursor=pointer]:
+            - /url: /bug_report_page.php
+            - generic [ref=f7e32]: 
+            - text: Criar Tarefa
+        - listitem [ref=f7e33]:
+          - link " Registro de Mudanças" [ref=f7e34] [cursor=pointer]:
+            - /url: /changelog_page.php
+            - generic [ref=f7e35]: 
+            - text: Registro de Mudanças
+        - listitem [ref=f7e36]:
+          - link " Planejamento" [ref=f7e37] [cursor=pointer]:
+            - /url: /roadmap_page.php
+            - generic [ref=f7e38]: 
+            - text: Planejamento
+        - listitem [ref=f7e39]:
+          - link " Resumo" [ref=f7e40] [cursor=pointer]:
+            - /url: /summary_page.php
+            - generic [ref=f7e41]: 
+            - text: Resumo
+        - listitem [ref=f7e42]:
+          - link " Gerenciar" [ref=f7e43] [cursor=pointer]:
+            - /url: /manage_overview_page.php
+            - generic [ref=f7e44]: 
+            - text: Gerenciar
+      - generic [ref=f7e45]: 
+    - generic [ref=f7e47]:
+      - generic [ref=f7e48]:
+        - list [ref=f7e49]:
+          - listitem [ref=f7e50]:
+            - generic [ref=f7e51]: 
+            - link "administrator" [ref=f7e52] [cursor=pointer]:
+              - /url: /account_page.php
+            - generic [ref=f7e53]: administrador
+        - generic [ref=f7e56]:
+          - 'textbox "Tarefa #" [ref=f7e57]'
+          - generic [ref=f7e58]: 
+      - generic [ref=f7e60]:
+        - generic [ref=f7e63]:
+          - generic [ref=f7e64]:
+            - heading " Filtros" [level=4] [ref=f7e65]:
+              - generic [ref=f7e66]: 
+              - text: Filtros
+            - generic [ref=f7e67]:
+              - generic [ref=f7e68]:
+                - link "" [ref=f7e69] [cursor=pointer]:
+                  - /url: "#"
+                - text:  
+              - link "" [ref=f7e71] [cursor=pointer]:
+                - /url: "#"
+            - text:  
+          - generic [ref=f7e73]:
+            - generic [ref=f7e76]:
+              - link " Redefinir" [ref=f7e77] [cursor=pointer]:
+                - /url: view_all_set.php?type=0
+                - generic [ref=f7e78]: 
+                - text: Redefinir
+              - link " Salvar" [ref=f7e79] [cursor=pointer]:
+                - /url: query_store_page.php
+                - generic [ref=f7e80]: 
+                - text: Salvar
+            - generic [ref=f7e81]:
+              - table [ref=f7e84]:
+                - rowgroup [ref=f7e85]:
+                  - row [ref=f7e86]:
+                    - cell [ref=f7e87]:
+                      - link "Relator" [ref=f7e88] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e89]:
+                      - link "Atribuído a" [ref=f7e90] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e91]:
+                      - link "Monitorado Por" [ref=f7e92] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e93]:
+                      - link "Nota Por" [ref=f7e94] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e95]:
+                      - link "Prioridade" [ref=f7e96] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e97]:
+                      - link "Gravidade" [ref=f7e98] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e99]:
+                      - link "Visibilidade" [ref=f7e100] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e101]:
+                      - link "Mostrar Tarefas \"Pegajosas\"" [ref=f7e102] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                  - row [ref=f7e103]:
+                    - cell "qualquer" [ref=f7e104]
+                    - cell "qualquer" [ref=f7e105]
+                    - cell "qualquer" [ref=f7e106]
+                    - cell "qualquer" [ref=f7e107]
+                    - cell "qualquer" [ref=f7e108]
+                    - cell "qualquer" [ref=f7e109]
+                    - cell "qualquer" [ref=f7e110]
+                    - cell "Sim" [ref=f7e111]
+                  - row [ref=f7e112]:
+                    - cell [ref=f7e113]:
+                      - link "Categoria" [ref=f7e114] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e115]:
+                      - link "Ocultar Status" [ref=f7e116] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e117]:
+                      - link "Estado" [ref=f7e118] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e119]:
+                      - link "Resolução" [ref=f7e120] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e121]:
+                      - link "Usar Filtros de Data" [ref=f7e122] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e123]:
+                      - link "Filtrar por Data da Última Atualização" [ref=f7e124] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                  - row [ref=f7e125]:
+                    - cell "qualquer" [ref=f7e126]
+                    - cell "fechado (e acima)" [ref=f7e127]
+                    - cell "qualquer" [ref=f7e128]
+                    - cell "qualquer" [ref=f7e129]
+                    - cell "Não" [ref=f7e130]
+                    - cell "Não" [ref=f7e131]
+                  - row [ref=f7e132]:
+                    - cell [ref=f7e133]:
+                      - link "Perfil" [ref=f7e134] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e135]:
+                      - link "Plataforma" [ref=f7e136] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e137]:
+                      - link "SO" [ref=f7e138] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e139]:
+                      - link "Versão SO" [ref=f7e140] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e141]:
+                      - link "Relações" [ref=f7e142] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell [ref=f7e143]:
+                      - link "Marcadores" [ref=f7e144] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                  - row [ref=f7e145]:
+                    - cell "qualquer" [ref=f7e146]
+                    - cell "qualquer" [ref=f7e147]
+                    - cell "qualquer" [ref=f7e148]
+                    - cell "qualquer" [ref=f7e149]
+                    - cell "qualquer" [ref=f7e150]
+                    - cell [ref=f7e151]
+                  - row [ref=f7e152]
+                  - row [ref=f7e153]:
+                    - cell [ref=f7e154]:
+                      - link "Exibir" [ref=f7e155] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell "50" [ref=f7e156]
+                    - cell [ref=f7e157]:
+                      - link "Ordenar por" [ref=f7e158] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell "Atualizado Descendente" [ref=f7e159]
+                    - cell [ref=f7e160]:
+                      - link "Tipo de correspondência" [ref=f7e161] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell "Todas as condições" [ref=f7e162]
+                    - cell [ref=f7e163]:
+                      - link "Ressaltar alteração (horas)" [ref=f7e164] [cursor=pointer]:
+                        - /url: /view_filters_page.php?for_screen=1&static=1&view_type=simple
+                    - cell "6" [ref=f7e165]
+              - generic [ref=f7e168]:
+                - textbox "Procurar" [ref=f7e169]: consulta-sem-resultados-qa-789xyz
+                - button "Aplicar Filtro" [ref=f7e170] [cursor=pointer]
+        - generic [ref=f7e174]:
+          - heading " Visualizando Tarefas 0 - 0 / 0" [level=4] [ref=f7e176]:
+            - generic [ref=f7e177]: 
+            - text: Visualizando Tarefas
+            - generic [ref=f7e178]: 0 - 0 / 0
+          - generic [ref=f7e179]:
+            - generic [ref=f7e182]:
+              - link "Imprimir Tarefas" [ref=f7e183] [cursor=pointer]:
+                - /url: print_all_bug_page.php
+              - link "Exportar para Arquivo CSV" [ref=f7e184] [cursor=pointer]:
+                - /url: csv_export.php
+              - link "Exportação para Excel" [ref=f7e185] [cursor=pointer]:
+                - /url: excel_xml_export.php
+              - link "Resumo" [ref=f7e186] [cursor=pointer]:
+                - /url: view_all_set.php?summary=1&temporary=y
+            - table [ref=f7e189]:
+              - rowgroup [ref=f7e190]:
+                - row [ref=f7e191]:
+                  - columnheader [ref=f7e192]
+                  - columnheader [ref=f7e193]
+                  - columnheader "P" [ref=f7e194]:
+                    - link "P" [ref=f7e195] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=priority&dir_add=ASC&type=2
+                  - columnheader "Núm" [ref=f7e196]:
+                    - link "Núm" [ref=f7e197] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=id&dir_add=ASC&type=2
+                  - columnheader "" [ref=f7e198]
+                  - columnheader "" [ref=f7e200]:
+                    - generic "Contagem de anexos" [ref=f7e201]: 
+                  - columnheader "Categoria" [ref=f7e202]:
+                    - link "Categoria" [ref=f7e203] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=category_id&dir_add=ASC&type=2
+                  - columnheader "Gravidade" [ref=f7e204]:
+                    - link "Gravidade" [ref=f7e205] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=severity&dir_add=ASC&type=2
+                  - columnheader "Estado" [ref=f7e206]:
+                    - link "Estado" [ref=f7e207] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=status&dir_add=ASC&type=2
+                  - columnheader "Atualizado " [ref=f7e208]:
+                    - link "Atualizado" [ref=f7e209] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=last_updated&dir_add=ASC&type=2
+                    - generic [ref=f7e210]: 
+                  - columnheader "Resumo" [ref=f7e211]:
+                    - link "Resumo" [ref=f7e212] [cursor=pointer]:
+                      - /url: view_all_set.php?sort_add=summary&dir_add=ASC&type=2
+              - rowgroup
+    - generic [ref=f7e216]:
+      - generic [ref=f7e218]:
+        - strong [ref=f7e219]:
+          - text: Powered by
+          - link "MantisBT" [ref=f7e220] [cursor=pointer]:
+            - /url: https://www.mantisbt.org
+        - text: Copyright © 2000 - 2026 MantisBT Team
+        - generic [ref=f7e221]:
+          - text: Contato
+          - link "administrator" [ref=f7e222] [cursor=pointer]:
+            - /url: mailto:webmaster@example.com
+          - text: para assistência
+      - link [ref=f7e225] [cursor=pointer]:
+        - /url: https://www.mantisbt.org
+        - 'img "Powered by Mantis Bug Tracker: a free and open source web based bug tracking system." [ref=f7e226]'
+    - link "" [ref=f7e227] [cursor=pointer]:
+      - /url: "#"

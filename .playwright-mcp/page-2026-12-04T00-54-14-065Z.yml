@@ -1,0 +1,16 @@
+- generic [ref=e13]:
+  - generic [ref=e14]:
+    - heading " Entrar" [level=4] [ref=e15]:
+      - generic [ref=e16]: 
+      - text: Entrar
+    - group [ref=e19]:
+      - generic [ref=e21]:
+        - textbox "" [active] [ref=e22]:
+          - /placeholder: Nome de usuário
+        - generic [ref=e23]: 
+      - button "Entrar" [ref=e25] [cursor=pointer]
+    - paragraph [ref=e28]:
+      - strong [ref=e29]: "AVISO:"
+      - text: Diretório Admin deve ser removido.
+  - link "criar uma nova conta" [ref=e31] [cursor=pointer]:
+    - /url: signup_page.php

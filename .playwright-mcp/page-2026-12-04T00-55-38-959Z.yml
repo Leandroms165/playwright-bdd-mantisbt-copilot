@@ -1,0 +1,204 @@
+- generic [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - generic:
+      - generic [ref=f3e3]:
+        - link "MantisBT" [ref=f3e4] [cursor=pointer]:
+          - /url: /my_view_page.php
+        - text: 
+      - list [ref=f3e6]:
+        - listitem [ref=f3e7]:
+          - link " Convidar Usuários" [ref=f3e9] [cursor=pointer]:
+            - /url: manage_user_create_page.php
+            - generic [ref=f3e10]: 
+            - text: Convidar Usuários
+        - listitem [ref=f3e11]:
+          - link "PROJETO TESTE " [ref=f3e12] [cursor=pointer]:
+            - /url: "#"
+            - text: PROJETO TESTE
+            - generic [ref=f3e13]: 
+        - listitem [ref=f3e14]:
+          - link " administrator " [ref=f3e15] [cursor=pointer]:
+            - /url: "#"
+            - generic [ref=f3e16]: 
+            - generic [ref=f3e17]: administrator
+            - generic [ref=f3e18]: 
+          - text:   
+  - generic [ref=f3e19]:
+    - generic [ref=f3e20]:
+      - list [ref=f3e21]:
+        - listitem [ref=f3e22]:
+          - link " Minha Visão" [ref=f3e23] [cursor=pointer]:
+            - /url: /my_view_page.php
+            - generic [ref=f3e24]: 
+            - text: Minha Visão
+        - listitem [ref=f3e25]:
+          - link " Ver Tarefas" [ref=f3e26] [cursor=pointer]:
+            - /url: /view_all_bug_page.php
+            - generic [ref=f3e27]: 
+            - text: Ver Tarefas
+        - listitem [ref=f3e28]:
+          - link " Criar Tarefa" [ref=f3e29] [cursor=pointer]:
+            - /url: /bug_report_page.php
+            - generic [ref=f3e30]: 
+            - text: Criar Tarefa
+        - listitem [ref=f3e31]:
+          - link " Registro de Mudanças" [ref=f3e32] [cursor=pointer]:
+            - /url: /changelog_page.php
+            - generic [ref=f3e33]: 
+            - text: Registro de Mudanças
+        - listitem [ref=f3e34]:
+          - link " Planejamento" [ref=f3e35] [cursor=pointer]:
+            - /url: /roadmap_page.php
+            - generic [ref=f3e36]: 
+            - text: Planejamento
+        - listitem [ref=f3e37]:
+          - link " Resumo" [ref=f3e38] [cursor=pointer]:
+            - /url: /summary_page.php
+            - generic [ref=f3e39]: 
+            - text: Resumo
+        - listitem [ref=f3e40]:
+          - link " Gerenciar" [ref=f3e41] [cursor=pointer]:
+            - /url: /manage_overview_page.php
+            - generic [ref=f3e42]: 
+            - text: Gerenciar
+      - generic [ref=f3e43]: 
+    - generic [ref=f3e45]:
+      - generic [ref=f3e46]:
+        - list [ref=f3e47]:
+          - listitem [ref=f3e48]:
+            - generic [ref=f3e49]: 
+            - link "administrator" [ref=f3e50] [cursor=pointer]:
+              - /url: /account_page.php
+            - generic [ref=f3e51]: administrador
+        - generic [ref=f3e54]:
+          - 'textbox "Tarefa #" [ref=f3e55]'
+          - generic [ref=f3e56]: 
+      - generic [ref=f3e61]:
+        - heading " Digite os Detalhes do Relatório" [level=4] [ref=f3e63]:
+          - generic [ref=f3e64]: 
+          - text: Digite os Detalhes do Relatório
+        - generic [ref=f3e65]:
+          - table [ref=f3e68]:
+            - rowgroup [ref=f3e69]:
+              - row [ref=f3e70]:
+                - rowheader "* Categoria" [ref=f3e71]:
+                  - text: "*"
+                  - generic [ref=f3e72]: Categoria
+                - cell "[Todos os Projetos] General" [ref=f3e73]:
+                  - combobox "Categoria" [ref=f3e74]:
+                    - option "[Todos os Projetos] General" [selected]
+              - row [ref=f3e75]:
+                - rowheader "Freqüência" [ref=f3e76]
+                - cell "não se tentou" [ref=f3e78]:
+                  - combobox "Freqüência" [ref=f3e79]:
+                    - option "sempre"
+                    - option "às vezes"
+                    - option "aleatório"
+                    - option "não se tentou" [selected]
+                    - option "incapaz de reproduzir"
+                    - option "N/D"
+              - row [ref=f3e80]:
+                - rowheader "Gravidade" [ref=f3e81]
+                - cell "pequeno" [ref=f3e83]:
+                  - combobox "Gravidade" [ref=f3e84]:
+                    - option "recurso"
+                    - option "trivial"
+                    - option "texto"
+                    - option "mínimo"
+                    - option "pequeno" [selected]
+                    - option "grande"
+                    - option "travamento"
+                    - option "obstáculo"
+              - row [ref=f3e85]:
+                - rowheader "Prioridade" [ref=f3e86]
+                - cell "normal" [ref=f3e88]:
+                  - combobox "Prioridade" [ref=f3e89]:
+                    - option "nenhuma"
+                    - option "baixa"
+                    - option "normal" [selected]
+                    - option "alta"
+                    - option "urgente"
+                    - option "imediato"
+              - row [ref=f3e90]:
+                - rowheader "Selecionar Perfil" [ref=f3e91]
+                - cell " OU Preencha" [ref=f3e93]:
+                  - text: 
+                  - generic [ref=f3e94]:
+                    - generic "+" [ref=f3e96] [cursor=pointer]: 
+                    - text: OU Preencha
+              - row [ref=f3e97]:
+                - rowheader "Atribuir a" [ref=f3e98]
+                - cell [ref=f3e100]:
+                  - combobox "Atribuir a" [ref=f3e101]:
+                    - option [selected]
+                    - option "administrator"
+              - row [ref=f3e102]:
+                - rowheader "* Resumo" [ref=f3e103]:
+                  - text: "*"
+                  - generic [ref=f3e104]: Resumo
+                - cell [ref=f3e105]:
+                  - textbox "Resumo" [active] [ref=f3e106]
+              - row [ref=f3e107]:
+                - rowheader "* Descrição" [ref=f3e108]:
+                  - text: "*"
+                  - generic [ref=f3e109]: Descrição
+                - cell [ref=f3e110]:
+                  - textbox "Descrição" [ref=f3e111]
+              - row [ref=f3e112]:
+                - rowheader "Passos para Reproduzir" [ref=f3e113]
+                - cell [ref=f3e115]:
+                  - textbox "Passos para Reproduzir" [ref=f3e116]
+              - row [ref=f3e117]:
+                - rowheader "Informações Adicionais" [ref=f3e118]
+                - cell [ref=f3e120]:
+                  - textbox "Informações Adicionais" [ref=f3e121]
+              - row [ref=f3e122]:
+                - rowheader "Aplicar Marcadores" [ref=f3e123]
+                - cell "(Separar por ',') Marcadores atuais" [ref=f3e125]:
+                  - generic [ref=f3e126]: (Separar por ',')
+                  - textbox [ref=f3e127]
+                  - combobox [ref=f3e128]:
+                    - option "Marcadores atuais" [selected]
+              - row [ref=f3e129]:
+                - 'rowheader "Enviar arquivos Tamanho máximo: 2,097 kB" [ref=f3e130]':
+                  - generic [ref=f3e131]: Enviar arquivos
+                  - text: "Tamanho máximo: 2,097 kB"
+                - cell " Anexe arquivos arrastando e soltando, selecionando e colando-os." [ref=f3e132]:
+                  - generic [ref=f3e133] [cursor=pointer]:
+                    - generic [ref=f3e134]: 
+                    - text: Anexe arquivos arrastando e soltando, selecionando e colando-os.
+              - row [ref=f3e135]:
+                - rowheader "Visibilidade" [ref=f3e136]
+                - cell " público privado" [ref=f3e137]:
+                  - generic [ref=f3e138]:
+                    - radio " público" [checked] [ref=f3e139] [cursor=pointer]
+                    - generic [ref=f3e140] [cursor=pointer]:  público
+                  - generic [ref=f3e141]:
+                    - radio "privado" [ref=f3e142] [cursor=pointer]
+                    - generic [ref=f3e143] [cursor=pointer]: privado
+              - row [ref=f3e144]:
+                - rowheader "Continuar Relatando" [ref=f3e145]
+                - cell "selecione para criar mais tarefas" [ref=f3e146]:
+                  - generic [ref=f3e147]:
+                    - checkbox "selecione para criar mais tarefas" [ref=f3e148] [cursor=pointer]
+                    - generic [ref=f3e149] [cursor=pointer]: selecione para criar mais tarefas
+          - generic [ref=f3e150]:
+            - generic [ref=f3e151]: "* requerido"
+            - button "Criar Nova Tarefa" [ref=f3e152] [cursor=pointer]
+    - generic [ref=f3e154]:
+      - generic [ref=f3e156]:
+        - strong [ref=f3e157]:
+          - text: Powered by
+          - link "MantisBT" [ref=f3e158] [cursor=pointer]:
+            - /url: https://www.mantisbt.org
+        - text: Copyright © 2000 - 2026 MantisBT Team
+        - generic [ref=f3e159]:
+          - text: Contato
+          - link "administrator" [ref=f3e160] [cursor=pointer]:
+            - /url: mailto:webmaster@example.com
+          - text: para assistência
+      - link [ref=f3e163] [cursor=pointer]:
+        - /url: https://www.mantisbt.org
+        - 'img "Powered by Mantis Bug Tracker: a free and open source web based bug tracking system." [ref=f3e164]'
+    - link "" [ref=f3e165] [cursor=pointer]:
+      - /url: "#"
